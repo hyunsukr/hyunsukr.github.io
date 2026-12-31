@@ -1,382 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <script></script>
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <link rel="icon" href="../../img/logo.png" />
-
-    <title>Hyun Suk Ryoo - Blog</title>
-
-    <!-- Bootstrap core CSS -->
-    <link
-      href="../../vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-
-    <!-- Custom fonts for this template -->
-    <link
-      href="../../vendor/fontawesome-free/css/all.min.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Montserrat:400,700"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Kaushan+Script"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700"
-      rel="stylesheet"
-      type="text/css"
-    />
-
-    <!-- Custom styles for this template -->
-    <link href="../../css/agency.min.css" rel="stylesheet" />
-    <link href="../css/blog.css" rel="stylesheet" />
-
-    <!-- Bootstrap core JavaScript -->
-    <!-- <script src="vendor/jquery/jquery.min.js"></script> -->
-    <!-- <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script> -->
-
-    <!-- Plugin JavaScript -->
-    <!-- <script src="vendor/jquery-easing/jquery.easing.min.js"></script> -->
-    <script src="../jquery/1.11.0-jquery.min.js"></script>
-    <script src="../js/left-nav.js"></script>
-    <script type="text/x-mathjax-config">
-      MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-    </script>
-    <script type="text/javascript"
-      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-    </script>
-  </head>
-
-  <body class="main">
-    <nav class="navbar navbar-expand-lg navbar-light">
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-toggle="collapse"
-        data-target="#navbarTogglerDemo03"
-        aria-controls="navbarTogglerDemo03"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <a class="navbar-brand" href="../main.html">
-        <img
-          src="../../img/logo.png"
-          width="30"
-          height="30"
-          class="d-inline-block align-top"
-          alt=""
-        />
-        Blog
-      </a>
-      <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
-        <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
-          <li class="nav-item active">
-            <a class="nav-link" href="../main.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="../archive/archive.html">Archive</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="../categories/all-categories.html"
-              >Categories</a
-            >
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="../../index.html">Profile</a>
-          </li>
-        </ul>
-        <ul class="navbar-nav my-lg-0">
-          <li class="list-inline-item">
-            <a href="https://github.com/hyunsukr/" target="_blank">
-              <i class="fab fa-github"></i>
-            </a>
-          </li>
-          <li class="list-inline-item">
-            <a href="https://www.linkedin.com/in/hyun-suk-ryoo/">
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </nav>
-    <br />
-    <div class="container-fluid">
-      <div class="row align-items-start">
-        <div class="col-sm-4 sticky-top" id="left-nav">
-          <!-- this grid should be sticky -->
-          <div class="card">
-            <img
-              src="../../img/profile2-web.jpg"
-              class="profile-img"
-              alt="profile-img"
-            />
-            <br />
-            <p>
-              Hyun Suk (Max) Ryoo <br />
-              Software Engineer & Data Scientist <br />
-              <i class="fas fa-map-marker-alt"></i> Ashburn, Va
-            </p>
-            <div clas="row" style="display: flex">
-              <div class="col-sm-6">
-                <p>
-                  Posts <br />
-                  6
-                </p>
-              </div>
-              <div class="col-sm-6">
-                <p>
-                  Categories <br />
-                  4
-                </p>
-              </div>
-            </div>
-            <ul class="list-inline social-buttons">
-              <li class="list-inline-item">
-                <a href="https://www.linkedin.com/in/hyun-suk-ryoo/">
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="https://github.com/hyunsukr/">
-                  <i class="fab fa-github"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="mailto:hyunsukr@gmail.com">
-                  <i class="far fa-envelope"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="/resume/resume.pdf">
-                  <i class="fas fa-file"></i>
-                </a>
-              </li>
-            </ul>
-            <br />
-          </div>
-          <div class="card">
-            <div class="row" style="text-align: left; margin-left: 0.5em">
-              <div class="col-md-6">
-                <p>
-                  <a href="../categories/all-categories.html"><i class="far fa-list-alt" aria-hidden="true"></i> Categories</a>
-                </p>
-                <ul>
-                  <li>
-                    <a href="../categories/machinelearning.html"
-                      >Machine Learning</a
-                    >
-                  </li>
-                  <li>
-                    <a href="../categories/regression.html">Regression</a>
-                  </li>
-                  <li>
-                    <a href="../categories/webscrapping.html">Web Scrapping</a>
-                  </li>
-                  <li>
-                    <a href="../categories/datascience.html">Data Science</a>
-                  </li>
-                </ul>
-              </div>
-              <div class="col-md-6">
-                <p><a href="../archive/archive.html"><i class="far fa-clock"></i> Time</p></a>
-                <ul>
-                  <li><a href="../archive/fall-2021.html">Fall 2021</a></li>
-                  <li><a href="../archive/fall-2020.html">Fall 2020</a></li>
-                  <li><a href="../archive/fall-2019.html">Fall 2019</a></li>
-                  <li><a href="../archive/spring-2019.html">Spring 2019</a></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-8">
-          <div class="card">
-            <h4>
-              Multiple Linear Regression and Logistic Regression on Insurance
-              Charges in America
-            </h4>
-            <div class="keywords">
-              <button style="pointer-events: none;">
-                Multiple Linear Regression
-              </button>
-              <button style="pointer-events: none;">
-                Logistic Regression
-              </button>
-              <button style="pointer-events: none;">
-                Interaction
-              </button>
-              <button style="pointer-events: none;">
-                Data Science
-              </button>
-              <button style="pointer-events: none;">
-                STAT 6021
-              </button>
-            </div>
-            <p><i class="fab fa-github"></i> Github Link : <a href="https://github.com/hyunsukr/STAT6021/tree/main/Project2">Github</a></p>
-            <p><i class="far fa-clock"></i> ~ 5 min read <i class="far fa-calendar-alt"></i> Spring 2019</p>
-            <div class="text-align:center">
-              <img src="../assets/insurance_logo.jpg" alt="tokyo" style="max-width: 100%" />
-            </div>
-            <p class="info-block">
-              <strong><u>Abstract</u></strong><br>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1a2e">
+  <title>Multiple Linear Regression and Logistic Regression on Insurance Charges in America — Max Ryoo</title>
+  <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+  <link rel="stylesheet" href="../../css/modern.css">
+  <link rel="stylesheet" href="../css/journal.css">
+  <link rel="stylesheet" href="../../vendor/fontawesome-free/css/all.min.css">
+  <script type="text/x-mathjax-config">MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</head>
+<body class="journal-page legacy-post">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell nav-wrap"><a class="wordmark" href="../../index.html">max ryoo<span>.</span></a><nav aria-label="Main navigation"><a href="../../index.html#about">About</a><a href="../../index.html#experience">Experience</a><a href="../../index.html#projects">Projects</a><a href="../main.html" aria-current="page">Notes <span aria-hidden="true">↗</span></a></nav><a class="nav-contact" href="mailto:hyunsukr@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></header>
+  <main id="main">
+    <header class="article-hero"><div class="article-shell"><a class="article-back" href="../main.html">← All projects &amp; notes</a><p class="journal-label">~ 5 min read Spring 2019</p><h1>Multiple Linear Regression and Logistic Regression on Insurance Charges in America</h1><div class="article-tags" aria-label="Topics"><span>Multiple Linear Regression</span><span>Logistic Regression</span><span>Interaction</span><span>Data Science</span><span>STAT 6021</span></div></div></header>
+    <article class="article-shell article-body legacy-body">
+<p><i class="fab fa-github"></i> Github Link : <a href="https://github.com/hyunsukr/STAT6021/tree/main/Project2">Github</a></p><div class="text-align:center">
+              <img alt="tokyo" src="../assets/insurance_logo.jpg" style="max-width: 100%"/>
+            </div><p class="info-block">
+              <strong><u>Abstract</u></strong><br/>
               Medical insurance has become one of the most widely utilized forms of insurance, with 92% of Americans being either partly or fully covered in the year 2019. Because of this, it is important that people have an idea of the level of charges they will incur when utilizing their insurance. Our goal was to predict and see variables that affect the insurance charges for individuals.
-            </p>
-
-            <p class="info-block">
-              <strong><u>Summary</u></strong><br>
-              For the study a total of three models were constructure. 
-              <ol class="info-block" style="margin-left: 2em;">
+            </p><p class="info-block">
+              <strong><u>Summary</u></strong><br/>
+              For the study a total of three models were constructure.
+              </p><ol class="info-block" style="margin-left: 2em;">
                 <li>Multiple Linear Regression for Smokers</li>
                 <li>Multiple Linear Regression for Non Smokers</li>
                 <li>Logistic Regression for both Smokers and Non Smokers</li>
-              </ol>
-            </p>
-
-            <p class="info-block">
-              The multiple linear regression model was split into the two subgroups of smokers and non smokers based on the two populations following seperate trends. 
+              </ol><p></p><p class="info-block">
+              The multiple linear regression model was split into the two subgroups of smokers and non smokers based on the two populations following seperate trends.
               The reasoning behind the splitting of the populations and construction of the models can be found in the report, which will be posted in the bottom of this blog post.
-              <br>
-              <i><u>Smoker Multiple Linear Regression</u></i> <br>
-              <div style="overflow-x: scroll; margin:0.5em">
+              <br/>
+              <i><u>Smoker Multiple Linear Regression</u></i> <br/>
+              </p><div style="overflow-x: scroll; margin:0.5em">
                 $$ \widehat{y^{0.5}} = 19.9145 + 4.1245 \text{bmi} + 0.7634 \text{age} $$
                 $$ R^2 = 0.7587 $$
                 $$ \text{Adjusted } R^2 = 0.7569 $$
-              </div>
-            </p>
-            <p class="info-block">
-              <i><u>Non Smoker Multiple Linear Regression*</u></i> <br>
-              <div style="overflow-x: scroll; margin:0.5em">
+              </div><p></p><p class="info-block">
+              <i><u>Non Smoker Multiple Linear Regression*</u></i> <br/>
+              </p><div style="overflow-x: scroll; margin:0.5em">
                 $$ \widehat{y^{0.5}} = 14.284 -1.388 I_1 - 4.108 I_2 - 3.919 I_3 + 1.679 \text{age } + 3.585 \text{children } - {3.230} \text{sex }$$
                 $$ R^2 = 0.9962 $$
                 $$ \text{Adjusted } R^2 = 0.9962 $$
-              </div>
-            </p>
-            <p class="info-block">
-              <i><u>Logistic Regression</u></i> <br>
-              <div style="overflow-x: scroll; margin:0.5em">
+              </div><p></p><p class="info-block">
+              <i><u>Logistic Regression</u></i> <br/>
+              </p><div style="overflow-x: scroll; margin:0.5em">
                 $$ \hat{y} = -8.397 + 0.185\text{age} + 0.010 \text{bmi} + 0.180 \text{children} + 22.858 \text{smoker} -0.279 I_1 - 0.813 I_2 - 0.887 I_3 - 0.278 \text{sex}$$
                 $$ \text{Null Deviance }: 1287.57 \text{ on } 935 DF $$
                 $$ \text{Residual Deviance }: 503.54 \text{ on } 927 DF $$
                 $$ AIC = 521.54 $$
-              </div>
-            </p>
-
-            <p class="info-block">
+              </div><p></p><p class="info-block">
               <small>* Multiple Linear Regression Assumption of constant variance not met.</small>
-            </p>
-            <hr>
-            <p class="info-block">
+            </p><hr/><p class="info-block">
               The project paper is available for preview.
-            <br>
+            <br/>
               <a href="../assets/papers/STAT6021-Final.pdf"><i class="fas fa-download"></i> Preview Research Paper</a>
-            <br>
+            <br/>
             <small>Group Members: Cepehr Alizadeh, Seth Harrison, Said Mrad</small>
-            </p>
-
-
-            <h6>Similar Posts</h6>
-            <div class="table-responsive keywords" style="padding: 1em">
-              <table class="table table-bordered table-hover">
-                <thead>
-                  <tr>
-                    <th class="col-5">Title</th>
-                    <th class="col-5">Key Words</th>
-                    <th class="col-2">Date</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr onclick="window.location='../posts/DS5100-olympic.html';">
-                    <td class="col-5">
-                      Analysis of Olympic Data with GDP
-                      <img
-                        src="../assets/olympic_rings.png"
-                        style="height: 1em"
-                      />
-                    </td>
-                    <td class="col-5">
-                      <button>Web Scrapping</button>
-                      <button>Linear Regression</button>
-                      <button>Linear Regression</button>
-                      <button>Data Science</button>
-                      <button>DS 5100</button>
-                    </td>
-                    <td class="col-2">Fall 2021</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <h6><a href="../main.html">All Posts</a></h6>
-          </div>
-        </div>
-      </div>
-    </div>
-    <footer class="footer">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-4"></div>
-          <div class="col-md-4">
-            <ul class="list-inline social-buttons">
-              <li class="list-inline-item">
-                <a href="https://www.linkedin.com/in/hyun-suk-ryoo/">
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="https://github.com/hyunsukr/">
-                  <i class="fab fa-github"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="mailto:hyunsukr@gmail.com">
-                  <i class="far fa-envelope"></i>
-                </a>
-              </li>
-              <li class="list-inline-item">
-                <a href="/resume/resume.pdf">
-                  <i class="fas fa-file"></i>
-                </a>
-              </li>
-            </ul>
-            <br />
-            <span class="copyright">Copyright &copy; Hyun Suk Ryoo</span>
-          </div>
-          <div class="col-md-4"></div>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Bootstrap core JavaScript -->
-    <script src="../../vendor/jquery/jquery.min.js"></script>
-    <script src="../../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="../../vendor/jquery-easing/jquery.easing.min.js"></script>
-
-    <!-- Custom scripts for this template -->
-    <script type="text/javascript">
-      $(document).ready(function () {
-      });
-    </script>
-  </body>
+            </p><aside class="article-related"><h2>Related projects</h2><a href="../posts/DS5100-olympic.html">Analysis of Olympic Data with GDP <span aria-hidden="true">↗</span></a></aside>
+    </article>
+    <div class="article-bottom"><div class="article-shell"><a href="../main.html">← Back to all projects &amp; notes</a></div></div>
+  </main>
+  <footer><div class="shell footer-inner"><a class="wordmark" href="../../index.html">max ryoo<span>.</span></a><p>© Max Ryoo</p><div><a href="https://github.com/hyunsukr/">GitHub ↗</a><a href="https://www.linkedin.com/in/hyun-suk-ryoo/">LinkedIn ↗</a><a href="../../index.html">Profile ↗</a></div></div></footer>
+</body>
 </html>
