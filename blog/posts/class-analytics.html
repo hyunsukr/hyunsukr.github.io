@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A technical case study on building CLASS Analytics, an end-to-end learning, assessment, and analytics platform.">
+  <meta name="theme-color" content="#0b1a2e">
+  <title>CLASS Analytics — Max Ryoo</title>
+  <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+  <link rel="stylesheet" href="../../css/modern.css">
+  <link rel="stylesheet" href="../css/journal.css">
+</head>
+<body class="journal-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell nav-wrap"><a class="wordmark" href="../../index.html">max ryoo<span>.</span></a><nav aria-label="Main navigation"><a href="../../index.html#about">About</a><a href="../../index.html#experience">Experience</a><a href="../../index.html#projects">Projects</a><a href="../main.html" aria-current="page">Notes <span aria-hidden="true">↗</span></a></nav><a class="nav-contact" href="mailto:hyunsukr@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></header>
+  <main id="main">
+    <header class="article-hero"><div class="article-shell"><a class="article-back" href="../main.html">← All projects &amp; notes</a><img class="article-class-logo" src="../../img/class-puzzle.png" alt=""><p class="journal-label">LEARNING ANALYTICS &nbsp; / &nbsp; PROJECT OVERVIEW</p><h1>CLASS Analytics</h1><p>An end-to-end platform for teaching, assessment, and learning analytics.</p></div></header>
+    <article class="article-shell article-body">
+      <div class="article-intro">
+        <p>CLASS Analytics (CLAN) is an AI-assisted learning platform I’ve built and developed over several years. I built its features end to end: the interfaces instructors and students use, the services behind them, and the integrations that bring coursework, assessment, analytics, and AI into the same workflow.</p>
+        <p>The goal is to reduce repetitive work for instructors while giving students a clearer way to engage with coursework and understand their progress. That means connecting the full cycle: create an assessment, deliver it, review the results, and use those results to guide what comes next.</p>
+      </div>
+      <div class="case-overview" aria-label="Project overview">
+        <div><span>MY ROLE</span><strong>Product features &amp; engineering</strong></div>
+        <div><span>FOCUS</span><strong>Learning &amp; assessment</strong></div>
+        <div><span>STACK</span><strong>React · TypeScript · Node.js · Python · PostgreSQL · R</strong></div>
+      </div>
+
+      <h2>One platform for the full classroom workflow</h2>
+      <p>I built CLASS Analytics around the work that happens before, during, and after an assessment. Instructors can organize courses and learning materials, create assignments and discussions, build question banks, assemble exams, and review submissions. Students have a place to access course materials, participate in discussions, submit work, take assessments, and review their results.</p>
+      <p>These features share the same course and assessment data. A question can move from the bank into an exam; the responses from that exam can then feed the gradebook, item analysis, and follow-up practice. Building those connections was as important as building each individual screen.</p>
+
+      <h2>Building questions and assessments</h2>
+      <p>The question system supports instructor-authored content, grouped questions, multiple choice, and free response. I built tools for organizing and reusing questions, generating variations and AI-assisted drafts, and assembling assessments. The platform connects to an R service for generating question content and graphics, which makes it possible to work with more than static text.</p>
+      <p>For adaptive exams, I integrated the student-facing test flow with a dedicated adaptive testing service. The application tracks responses and assessment progress while the API exchanges information with the adaptive engine to select items and return ability estimates. I presented an introduction to this work at the 2024 International Association for Computerized Adaptive Testing conference, including the role of item response theory in assessment.</p>
+
+      <h2>From a worksheet to a reusable question bank</h2>
+      <p>One of the more involved workflows is importing questions from an existing PDF worksheet. I built an AI-assisted pipeline that processes the document page by page, carries forward relevant instructions from a preceding page, and turns extracted content into structured multiple-choice or free-response drafts. It also handles mathematical notation and can suggest answers and feedback.</p>
+      <p>The interface keeps the source page alongside the extracted questions so an instructor can check the result. The system flags uncertain or incomplete content, distinguishes source-derived answers from generated suggestions, and requires the questions to be reviewed before saving. That review step matters: importing a worksheet is not just a text extraction problem; the questions, answer choices, shared instructions, and any diagrams have to remain usable together.</p>
+
+      <h2>Grading and making results useful</h2>
+      <p>I built the gradebook and analysis views to help instructors move beyond a single final score. The platform can display score distributions, question-level response patterns, and performance by topic. In the current development work, free-response analysis separates full credit, partial credit, and responses still awaiting review; topic-level views can also support creating follow-up practice.</p>
+      <p>For grading and interpretation, I added AI-assisted workflows for free-response exams and assignments, along with tools for analyzing individual questions, tests, and student learning patterns. Instructors can review suggested grades and feedback and retain the final judgment. On the student side, the goal is to make results easier to understand and use for improvement.</p>
+
+      <h2>The system behind it</h2>
+      <p>CLASS Analytics uses React and TypeScript on the frontend, Node.js and Express for the API, PostgreSQL for data, and Python and R for supporting services. I built features across the stack, connecting classroom workflows with assessment, analytics, and AI.</p>
+      <div class="article-links"><h2>Learn more</h2><a href="https://class-analytics.com/">Visit CLASS Analytics <span aria-hidden="true">↗</span></a><a href="https://iacat2024.com/static/media/2024programbook.bd6f5a874c1e6cadae87.pdf#page=46">Read the IACAT 2024 presentation abstract <span aria-hidden="true">↗</span></a></div>
+    </article>
+    <div class="article-bottom"><div class="article-shell"><a href="../main.html">← Back to all projects &amp; notes</a></div></div>
+  </main>
+  <footer><div class="shell footer-inner"><a class="wordmark" href="../../index.html">max ryoo<span>.</span></a><p>© Max Ryoo</p><div><a href="https://github.com/hyunsukr/">GitHub ↗</a><a href="https://www.linkedin.com/in/hyun-suk-ryoo/">LinkedIn ↗</a><a href="../../index.html">Profile ↗</a></div></div></footer>
+</body>
+</html>
